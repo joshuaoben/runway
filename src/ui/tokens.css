@@ -1,0 +1,100 @@
+/*
+ * Design tokens. Every colour, space, radius, type and motion value used by the
+ * component library comes from here; components and screens never write raw values.
+ */
+:root {
+  color-scheme: light dark;
+
+  --color-bg: #f6f7f9;
+  --color-surface: #ffffff;
+  --color-surface-sunken: #eef0f3;
+  --color-border: #d9dde3;
+  --color-border-strong: #aab2bd;
+  --color-text: #1a1e24;
+  --color-text-muted: #556070;
+  --color-accent: #0a58c8;
+  --color-accent-hover: #0847a3;
+  --color-on-accent: #ffffff;
+  --color-accent-soft: #e4eeff;
+  --color-positive: #0a7a3f;
+  --color-positive-soft: #e2f4e9;
+  --color-negative: #b42318;
+  --color-negative-soft: #fdeceb;
+  --color-warning: #8a5300;
+  --color-warning-soft: #fff1d6;
+  --color-focus: #0a58c8;
+  --color-scrim: rgb(16 20 26 / 0.55);
+  --color-chart-grid: #e3e6eb;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+
+  --radius-s: 0.375rem;
+  --radius-m: 0.625rem;
+  --radius-l: 1rem;
+  --radius-full: 999px;
+
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.75rem;
+  --text-display: 2.25rem;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-strong: 650;
+  --leading-tight: 1.2;
+  --leading-normal: 1.5;
+
+  --control-height: 2.5rem;
+  --border-width: 1px;
+  --border-width-strong: 2px;
+  --shadow-raised: 0 0.5rem 2rem rgb(16 20 26 / 0.18);
+  --duration-quick: 120ms;
+  --page-gutter: var(--space-4);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #0f1318;
+    --color-surface: #171c23;
+    --color-surface-sunken: #11161c;
+    --color-border: #2a313b;
+    --color-border-strong: #4a5461;
+    --color-text: #eceff3;
+    --color-text-muted: #a3adba;
+    --color-accent: #72adff;
+    --color-accent-hover: #9cc4ff;
+    --color-on-accent: #07101c;
+    --color-accent-soft: #1a2a42;
+    --color-positive: #4cc38a;
+    --color-positive-soft: #123022;
+    --color-negative: #ff8f84;
+    --color-negative-soft: #3a1a18;
+    --color-warning: #f0b45a;
+    --color-warning-soft: #33260e;
+    --color-focus: #9cc4ff;
+    --color-scrim: rgb(0 0 0 / 0.65);
+    --color-chart-grid: #232a33;
+    --shadow-raised: 0 0.5rem 2rem rgb(0 0 0 / 0.5);
+  }
+}
+
+@media (min-width: 64rem) {
+  :root {
+    --page-gutter: var(--space-6);
+  }
+}
+
+@media (pointer: coarse) {
+  :root {
+    --control-height: 2.75rem;
+  }
+}
